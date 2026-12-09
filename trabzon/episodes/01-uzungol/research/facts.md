@@ -14,8 +14,9 @@
 | 3 | Oluşum zamanı yaygın olarak 17. yüzyıl kabul ediliyor; kesin bilimsel yaş tespiti bulunamadı | aynı Hürriyet Daily News yazısı | orta, TARİH KESİN DEĞİL |
 | 4 | Başka bir değerlendirmeye göre yan derelerden gelen moloz ve çamur aşırı yağışla birikip dereyi kapatmış | https://t24.com.tr/index.php/haber/uzungolde-aluvyon-tehlikesi,461260 | orta |
 | 5 | Aynı yazıya göre gölün ömrü sınırlı, alüvyon tehlikesi var | T24 yazısı | orta |
+| 6 | Çamurdan arındırma çalışmaları belirli aralıklarla devam ediyor | sayfa sahibinin beyanı (yayından önce haber kaynağı eklenecek) | kullanıcı beyanı |
 
 # Bilerek KULLANILMAYANLAR
 - Halk efsanesi: aramada bulunamadı, uydurulmayacak
 - Su seviyesi düşüşü sayıları: sadece başlık görüldü, doğrulanmadı
-- Güncel çamurdan arındırma durumu: yayından önce güncel haberlerle doğrula
+
