@@ -1,42 +1,9 @@
 [
-  {
-    "id": "l1_hook",
-    "text": "Uzungöl'ü yaratan şey, onu yok da edebilir."
-  },
-  {
-    "id": "l2",
-    "text": "Trabzon'un en ünlü gölü, bir yamacın çöküşüyle doğdu."
-  },
-  {
-    "id": "l3",
-    "text": "Kopan yamaç Haldizen Deresi'nin yolunu kapattı."
-  },
-  {
-    "id": "l4",
-    "text": "Su geçemedi, arkasında birikti. Doğal bir baraj oldu."
-  },
-  {
-    "id": "l5",
-    "text": "17. yüzyılda olduğu söylenir, ama kesin tarihi bilinmiyor."
-  },
-  {
-    "id": "l6",
-    "text": "Yani Uzungöl bir heyelan set gölü."
-  },
-  {
-    "id": "l7",
-    "text": "Ama aynı dağlardan inen çamur ve moloz gölü doldurabiliyor."
-  },
-  {
-    "id": "l8",
-    "text": "Çamur temizliği belirli aralıklarla sürüyor, ama gölün ömrü sınırlı."
-  },
-  {
-    "id": "l9",
-    "text": "Yani onu güzel yapan şey, bir gün bitirebilir."
-  },
-  {
-    "id": "l10",
-    "text": "Uzungöl'ü korumak için ne yapmalı? Yorumlara GÖL yaz."
-  }
+  {"id": "l1_hook", "text": "Uzungöl'ü yaratan şey, onu yok da edebilir."},
+  {"id": "l2", "text": "Bir yamaç koptu, Haldizen Deresi'ni tıkadı."},
+  {"id": "l3", "text": "Su birikti, doğal bir baraj oldu."},
+  {"id": "l4", "text": "Tarihi kesin değil, 17. yüzyıl denir."},
+  {"id": "l5", "text": "Ama aynı dağlardan inen çamur gölü dolduruyor."},
+  {"id": "l6", "text": "Temizlik belirli aralıklarla sürüyor, ama ömür sınırlı."},
+  {"id": "l7", "text": "Uzungöl'ü korumak için ne yapmalı? Yorumlara GÖL yaz."}
 ]

@@ -2,7 +2,7 @@
 - Sayfa: @trbdelisi (Instagram), Trabzon odaklı kısa dikey videolar
 - Konu: Uzungöl nasıl oluştu
 - Format: "Trabzon'da bunu biliyor muydun?" (25 sn), kâğıt kesme tarzı
-- Dil: Türkçe. Ses: yerel kayıt yok (karar verildi), seslendirme TTS veya yer tutucu
+- Dil: Türkçe. Ses: edge-tts nöral Türkçe (tr-TR-AhmetNeural veya EmelNeural), yerel kayıt yok
 - İddia: Uzungöl'ü yaratan heyelan türü olay, gölün ömrünü de sınırlıyor
 - CTA: yorum anahtar kelimesi GÖL
 
