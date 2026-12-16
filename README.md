@@ -63,6 +63,15 @@ PDF'ler `cikti/` klasörüne yazılır. Şablonlardaki rakam ve metinler **örne
 
 Tüm dosyalar yerelden çalışır, internet bağlantısı gerekmez.
 
-## 5. Gizlilik uyarısı
+## 5. Kurumsal kimlik
+
+Logo ve palet [trabzon.bel.tr/Web/Logolar](https://www.trabzon.bel.tr/Web/Logolar) sayfasından alınmıştır (`sablon/logo/`).
+
+- Mavi tonlar: `#113768 #194379 #23528E #376AAC #4D81C5`
+- Kırmızı tonlar: `#C03D3D #D25656 #DC6868 #E57B7B #EE9999`
+- Sitedeki logo kuralları: logonun oranı, boyutu ve renkleri değiştirilmez, logo başka bir logonun veya tasarım öğesinin parçası yapılmaz, çevresinde logo yüksekliği kadar boşluk bırakılır.
+- Koyu zeminde beyaz logo, açık zeminde renkli logo kullanılır.
+
+## 6. Gizlilik uyarısı
 
 Depo GitHub'a yüklenir. Kişisel veri, ihale ve personel bilgisi, iç yazışma ve gizli belgeleri buraya koymayın. Depoyu özel (private) tutun.

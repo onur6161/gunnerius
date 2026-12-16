@@ -6,7 +6,7 @@
 .kapak h1{font-size:2.8em;margin:0 0 .1em}
 .kapak h3{font-weight:400;opacity:.95}
 .kapak .alt{opacity:.8;margin-top:1.4em}
-.rozet{display:inline-block;background:var(--amber);color:var(--koyu);font-size:.5em;font-weight:700;padding:.3em .9em;border-radius:99px;margin-bottom:1.4em}
+.rozet{display:inline-block;background:var(--vurgu-acik);color:var(--koyu);font-size:.5em;font-weight:700;padding:.3em .9em;border-radius:99px;margin-bottom:1.4em}
 .gundem{font-size:1.15em;line-height:1.9;padding-left:1.2em}
 .gundem li::marker{color:var(--turkuaz);font-weight:700}
 .kartlar{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
@@ -14,7 +14,7 @@
 .kart .ikon{font-size:1.5em}.kart h4{margin:.2em 0}.kart p{margin:0;font-size:.7em;color:var(--gri)}
 .rakamlar{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
 .rakam{background:var(--lacivert);color:#fff;border-radius:12px;padding:22px 28px}
-.rakam b{display:block;font-size:2.4em;color:var(--amber);line-height:1}
+.rakam b{display:block;font-size:2.4em;color:var(--vurgu-acik);line-height:1}
 .rakam span{font-size:.7em;opacity:.9}
 .barlar{display:flex;flex-direction:column;gap:22px}
 .bar{display:grid;grid-template-columns:230px 1fr 70px;align-items:center;gap:16px;font-size:.8em}
@@ -27,3 +27,8 @@
 .karar ul{list-style:none;padding:0;font-size:1.05em;line-height:2.1}
 .karar li::before{content:"▶";color:var(--amber);margin-right:.6em}
 .dipnot{margin-top:1.6em;font-size:.45em;color:var(--gri)}
+/* Logo: oranı ve renkleri değiştirmeyin; çevresinde logo yüksekliği kadar boşluk bırakın. */
+.marka{position:absolute;top:30px;right:40px;height:64px;z-index:20}
+.kapak-logo{height:150px;margin-bottom:46px;display:block}
+.kapak h1{margin-top:0}
+.reveal .progress{color:var(--vurgu)}

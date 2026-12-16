@@ -1,7 +1,10 @@
-/* Destek Hizmetleri Daire Başkanlığı – ortak kurumsal tema.
-   Renkleri ve logoyu bu dosyadan değiştirin; hem sunum hem brifing kullanır. */
+/* Trabzon Büyükşehir Belediyesi – Destek Hizmetleri Daire Başkanlığı ortak teması.
+   Palet kaynağı: trabzon.bel.tr/Web/Logolar "Renk Kullanımı" bölümü.
+   Mavi tonlar: #113768 #194379 #23528E #376AAC #4D81C5
+   Kırmızı tonlar: #C03D3D #D25656 #DC6868 #E57B7B #EE9999 */
 :root{
-  --lacivert:#12355B; --koyu:#0B2340; --turkuaz:#1B9AAA; --amber:#F2A900;
-  --acik:#F4F7FA; --gri:#5B6B7B; --kirmizi:#C8453B; --yesil:#2E8B57;
+  --koyu:#113768; --lacivert:#194379; --turkuaz:#376AAC; --mavi:#23528E; --mavi-acik:#4D81C5;
+  --vurgu:#C03D3D; --vurgu-acik:#EE9999; --amber:#C03D3D; --uyari:#D98E04;
+  --acik:#F2F5FA; --gri:#5B6B7B; --kirmizi:#C03D3D; --yesil:#2E8B57;
   --font:"Segoe UI","Helvetica Neue",Arial,sans-serif;
 }

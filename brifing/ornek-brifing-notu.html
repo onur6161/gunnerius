@@ -10,21 +10,22 @@
 body{margin:0;background:#cfd6de;font-family:var(--font);color:var(--koyu);font-size:10.5pt;line-height:1.45}
 .sayfa{width:210mm;height:297mm;margin:10mm auto;background:#fff;position:relative;overflow:hidden;page-break-after:always}
 @media print{body{background:#fff}.sayfa{margin:0}}
-header{background:linear-gradient(135deg,var(--koyu),var(--lacivert));color:#fff;padding:14mm 16mm 10mm;border-bottom:4px solid var(--amber)}
+header{background:linear-gradient(135deg,var(--koyu),var(--lacivert));color:#fff;padding:14mm 16mm 10mm;border-bottom:4px solid var(--vurgu);display:flex;justify-content:space-between;align-items:center}
+header img{height:26mm}
 header small{letter-spacing:.12em;opacity:.8;font-size:8pt}
 header h1{margin:2mm 0 1mm;font-size:21pt}
 header .meta{display:flex;gap:10mm;font-size:9pt;opacity:.9;margin-top:3mm}
 .icerik{padding:8mm 16mm}
 h2{font-size:12pt;color:var(--lacivert);border-left:4px solid var(--turkuaz);padding-left:3mm;margin:6mm 0 2.5mm}
-.ozet{background:var(--acik);border-left:4px solid var(--amber);padding:4mm 5mm;border-radius:0 3mm 3mm 0}
+.ozet{background:var(--acik);border-left:4px solid var(--vurgu);padding:4mm 5mm;border-radius:0 3mm 3mm 0}
 .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm}
 .kpi div{background:var(--lacivert);color:#fff;border-radius:2mm;padding:3mm;text-align:center}
-.kpi b{display:block;font-size:17pt;color:var(--amber)}.kpi span{font-size:8pt}
+.kpi b{display:block;font-size:17pt;color:var(--vurgu-acik)}.kpi span{font-size:8pt}
 table{width:100%;border-collapse:collapse;font-size:9.5pt}
 th{background:var(--lacivert);color:#fff;text-align:left;padding:2mm 3mm}
 td{padding:2mm 3mm;border-bottom:1px solid #dde5ee}
 tr:nth-child(even) td{background:var(--acik)}
-.durum{font-weight:700}.iyi{color:var(--yesil)}.orta{color:var(--amber)}.kotu{color:var(--kirmizi)}
+.durum{font-weight:700}.iyi{color:var(--yesil)}.orta{color:var(--uyari)}.kotu{color:var(--kirmizi)}
 ul{margin:1mm 0;padding-left:5mm}
 .alt{position:absolute;bottom:0;left:0;right:0;padding:3mm 16mm;font-size:8pt;color:var(--gri);border-top:1px solid #dde5ee;display:flex;justify-content:space-between}
 .gizli{color:var(--kirmizi);font-weight:700}
@@ -33,9 +34,12 @@ ul{margin:1mm 0;padding-left:5mm}
 <body>
 <div class="sayfa">
   <header>
-    <small>DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI</small>
+    <div>
+    <small>TRABZON BÜYÜKŞEHİR BELEDİYESİ • DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI</small>
     <h1>Faaliyet Brifing Notu</h1>
     <div class="meta"><span>Tarih: 16.12.2026</span><span>Hazırlayan: [Ad Soyad]</span><span>Sunulan: Başkanlık Makamı</span></div>
+    </div>
+    <img src="../sablon/logo/trabzon-buyuksehir-belediyesi-logo-beyaz.svg" alt="Trabzon Büyükşehir Belediyesi">
   </header>
   <div class="icerik">
     <h2>Yönetici Özeti</h2>

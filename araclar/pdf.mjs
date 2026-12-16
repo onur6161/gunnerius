@@ -7,7 +7,7 @@ const a4=bay.includes('--a4')||hedef.endsWith('.html');
 const sunucu=http.createServer((q,s)=>{let f=path.join(kok,decodeURIComponent(q.url.split('?')[0]));
   if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
   if(!fs.existsSync(f)){s.writeHead(404).end();return;}
-  const t={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css'}[path.extname(f)]||'application/octet-stream';
+  const t={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png'}[path.extname(f)]||'application/octet-stream';
   s.writeHead(200,{'Content-Type':t});fs.createReadStream(f).pipe(s);}).listen(0);
 await new Promise(r=>sunucu.once('listening',r));
 const port=sunucu.address().port;
