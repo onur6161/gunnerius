@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Destek Hizmetleri Daire Başkanlığı – Faaliyet Brifingi</title>
+<link rel="stylesheet" href="../../node_modules/reveal.js/dist/reset.css">
+<link rel="stylesheet" href="../../node_modules/reveal.js/dist/reveal.css">
+<link rel="stylesheet" href="../../sablon/tema.css">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- 1 KAPAK -->
+<section class="kapak" data-background-gradient="linear-gradient(135deg,#0B2340,#12355B 60%,#1B9AAA)">
+  <div class="rozet">ÖRNEK VERİLERLE HAZIRLANMIŞTIR</div>
+  <h1>Faaliyet Brifingi</h1>
+  <h3>Destek Hizmetleri Daire Başkanlığı</h3>
+  <p class="alt">2026 Yılı • Başkanlık Makamı Sunumu</p>
+</section>
+
+<!-- 2 GÜNDEM -->
+<section>
+  <h2>Gündem</h2>
+  <ol class="gundem">
+    <li class="fragment fade-up">Hizmet alanlarımız</li>
+    <li class="fragment fade-up">Rakamlarla yıl özeti</li>
+    <li class="fragment fade-up">Bütçe dağılımı</li>
+    <li class="fragment fade-up">Yol haritası</li>
+    <li class="fragment fade-up">Karar gerektiren konular</li>
+  </ol>
+</section>
+
+<!-- 3 HİZMET ALANLARI -->
+<section>
+  <h2>Hizmet Alanlarımız</h2>
+  <div class="kartlar">
+    <div class="kart fragment zoom-in"><span class="ikon">🚌</span><h4>Araç ve Filo</h4><p>Bakım, yakıt, sigorta, kiralama</p></div>
+    <div class="kart fragment zoom-in"><span class="ikon">🏢</span><h4>Bina ve Tesis</h4><p>Bakım onarım, temizlik, güvenlik</p></div>
+    <div class="kart fragment zoom-in"><span class="ikon">📦</span><h4>Satın Alma</h4><p>Mal ve hizmet alımları, ihale süreçleri</p></div>
+    <div class="kart fragment zoom-in"><span class="ikon">🗄️</span><h4>Depo ve Envanter</h4><p>Stok takibi, demirbaş yönetimi</p></div>
+  </div>
+</section>
+
+<!-- 4 RAKAMLAR -->
+<section>
+  <h2>Rakamlarla 2026</h2>
+  <div class="rakamlar">
+    <div class="rakam"><b data-count="1248">0</b><span>Tamamlanan iş talebi</span></div>
+    <div class="rakam"><b data-count="86" data-suffix="%">0</b><span>Zamanında kapanış oranı</span></div>
+    <div class="rakam"><b data-count="342">0</b><span>Yönetilen araç</span></div>
+    <div class="rakam"><b data-count="57">0</b><span>Sonuçlanan ihale</span></div>
+  </div>
+  <p class="dipnot">Kaynak: örnek veri – kendi verilerinizle değiştirin.</p>
+</section>
+
+<!-- 5 BÜTÇE -->
+<section>
+  <h2>Bütçe Dağılımı</h2>
+  <div class="barlar">
+    <div class="bar" style="--w:78%"><label>Araç ve filo</label><i><span></span></i><em>%78</em></div>
+    <div class="bar" style="--w:61%"><label>Bina ve tesis</label><i><span></span></i><em>%61</em></div>
+    <div class="bar" style="--w:44%"><label>Satın alma</label><i><span></span></i><em>%44</em></div>
+    <div class="bar" style="--w:27%"><label>Depo ve envanter</label><i><span></span></i><em>%27</em></div>
+  </div>
+  <p class="dipnot">Gerçekleşme oranı • örnek veri</p>
+</section>
+
+<!-- 6 YOL HARİTASI -->
+<section>
+  <h2>Yol Haritası</h2>
+  <div class="zaman">
+    <div class="adim fragment fade-right"><b>1. Çeyrek</b><span>Filo envanteri sayısallaştırma</span></div>
+    <div class="adim fragment fade-right"><b>2. Çeyrek</b><span>Talep takip sistemi devreye alma</span></div>
+    <div class="adim fragment fade-right"><b>3. Çeyrek</b><span>Enerji verimliliği uygulamaları</span></div>
+    <div class="adim fragment fade-right"><b>4. Çeyrek</b><span>Performans değerlendirme ve raporlama</span></div>
+  </div>
+</section>
+
+<!-- 7 KARAR -->
+<section class="karar">
+  <h2>Karar Gerektiren Konular</h2>
+  <ul>
+    <li class="fragment highlight-current-blue">Filo yenileme planı onayı</li>
+    <li class="fragment highlight-current-blue">Bina bakım sözleşmelerinin birleştirilmesi</li>
+    <li class="fragment highlight-current-blue">Ek personel talebi</li>
+  </ul>
+</section>
+
+<!-- 8 KAPANIŞ -->
+<section class="kapak" data-background-gradient="linear-gradient(135deg,#1B9AAA,#12355B 60%,#0B2340)">
+  <h1>Teşekkürler</h1>
+  <p class="alt">Sorular ve görüşler</p>
+</section>
+
+</div></div>
+<script type="module">
+import Reveal from '../../node_modules/reveal.js/dist/reveal.esm.js';
+const yazdir = location.search.includes('print-pdf');
+const deck = new Reveal({hash:true,pdfSeparateFragments:false,width:1280,height:720,margin:0.04,
+  transition:'slide',backgroundTransition:'fade',controls:true,progress:true,slideNumber:'c/t'});
+
+function say(el){
+  const hedef=+el.dataset.count, ek=el.dataset.suffix||'';
+  if(yazdir){el.textContent=hedef.toLocaleString('tr-TR')+ek;return;}
+  const t0=performance.now(), sure=1400;
+  (function adim(t){
+    const k=Math.min((t-t0)/sure,1), e=1-Math.pow(1-k,3);
+    el.textContent=Math.round(hedef*e).toLocaleString('tr-TR')+ek;
+    if(k<1)requestAnimationFrame(adim);
+  })(t0);
+}
+function tara(slide){slide.querySelectorAll('[data-count]').forEach(say);}
+deck.on('slidechanged',e=>tara(e.currentSlide));
+deck.initialize().then(()=>tara(deck.getCurrentSlide()));
+if(yazdir) document.querySelectorAll('[data-count]').forEach(say);
+</script>
+</body>
+</html>

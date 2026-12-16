@@ -1,0 +1,7 @@
+/* Destek Hizmetleri Daire Başkanlığı – ortak kurumsal tema.
+   Renkleri ve logoyu bu dosyadan değiştirin; hem sunum hem brifing kullanır. */
+:root{
+  --lacivert:#12355B; --koyu:#0B2340; --turkuaz:#1B9AAA; --amber:#F2A900;
+  --acik:#F4F7FA; --gri:#5B6B7B; --kirmizi:#C8453B; --yesil:#2E8B57;
+  --font:"Segoe UI","Helvetica Neue",Arial,sans-serif;
+}

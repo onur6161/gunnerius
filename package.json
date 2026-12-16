@@ -1,0 +1,27 @@
+{
+  "name": "gunnerius",
+  "version": "1.0.0",
+  "description": "Destek Hizmetleri Daire Başkanlığı sunum ve brifing çalışma alanı",
+  "scripts": {
+    "sunum": "node araclar/sunucu.mjs",
+    "pdf": "node araclar/pdf.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onur6161/gunnerius.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/onur6161/gunnerius/issues"
+  },
+  "homepage": "https://github.com/onur6161/gunnerius#readme",
+  "dependencies": {
+    "reveal.js": "^5.2.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

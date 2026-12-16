@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Brifing Notu – Destek Hizmetleri Daire Başkanlığı</title>
+<link rel="stylesheet" href="../sablon/tema.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#cfd6de;font-family:var(--font);color:var(--koyu);font-size:10.5pt;line-height:1.45}
+.sayfa{width:210mm;height:297mm;margin:10mm auto;background:#fff;position:relative;overflow:hidden;page-break-after:always}
+@media print{body{background:#fff}.sayfa{margin:0}}
+header{background:linear-gradient(135deg,var(--koyu),var(--lacivert));color:#fff;padding:14mm 16mm 10mm;border-bottom:4px solid var(--amber)}
+header small{letter-spacing:.12em;opacity:.8;font-size:8pt}
+header h1{margin:2mm 0 1mm;font-size:21pt}
+header .meta{display:flex;gap:10mm;font-size:9pt;opacity:.9;margin-top:3mm}
+.icerik{padding:8mm 16mm}
+h2{font-size:12pt;color:var(--lacivert);border-left:4px solid var(--turkuaz);padding-left:3mm;margin:6mm 0 2.5mm}
+.ozet{background:var(--acik);border-left:4px solid var(--amber);padding:4mm 5mm;border-radius:0 3mm 3mm 0}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm}
+.kpi div{background:var(--lacivert);color:#fff;border-radius:2mm;padding:3mm;text-align:center}
+.kpi b{display:block;font-size:17pt;color:var(--amber)}.kpi span{font-size:8pt}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}
+th{background:var(--lacivert);color:#fff;text-align:left;padding:2mm 3mm}
+td{padding:2mm 3mm;border-bottom:1px solid #dde5ee}
+tr:nth-child(even) td{background:var(--acik)}
+.durum{font-weight:700}.iyi{color:var(--yesil)}.orta{color:var(--amber)}.kotu{color:var(--kirmizi)}
+ul{margin:1mm 0;padding-left:5mm}
+.alt{position:absolute;bottom:0;left:0;right:0;padding:3mm 16mm;font-size:8pt;color:var(--gri);border-top:1px solid #dde5ee;display:flex;justify-content:space-between}
+.gizli{color:var(--kirmizi);font-weight:700}
+</style>
+</head>
+<body>
+<div class="sayfa">
+  <header>
+    <small>DESTEK HİZMETLERİ DAİRE BAŞKANLIĞI</small>
+    <h1>Faaliyet Brifing Notu</h1>
+    <div class="meta"><span>Tarih: 16.12.2026</span><span>Hazırlayan: [Ad Soyad]</span><span>Sunulan: Başkanlık Makamı</span></div>
+  </header>
+  <div class="icerik">
+    <h2>Yönetici Özeti</h2>
+    <div class="ozet">Daire Başkanlığımız 2026 yılında planlanan hizmetlerin büyük bölümünü zamanında tamamlamıştır. Filo yenileme ve bakım sözleşmelerinin birleştirilmesi konularında makam kararı beklenmektedir. <em>(Örnek metin)</em></div>
+    <div class="kpi">
+      <div><b>1.248</b><span>Tamamlanan talep</span></div><div><b>%86</b><span>Zamanında kapanış</span></div>
+      <div><b>342</b><span>Yönetilen araç</span></div><div><b>57</b><span>Sonuçlanan ihale</span></div>
+    </div>
+    <h2>Hizmet Alanlarına Göre Durum</h2>
+    <table>
+      <tr><th>Alan</th><th>Hedef</th><th>Gerçekleşen</th><th>Durum</th></tr>
+      <tr><td>Araç ve filo</td><td>%100</td><td>%78</td><td class="durum orta">Takipte</td></tr>
+      <tr><td>Bina ve tesis</td><td>%100</td><td>%61</td><td class="durum kotu">Gecikme</td></tr>
+      <tr><td>Satın alma</td><td>%100</td><td>%92</td><td class="durum iyi">Yolunda</td></tr>
+      <tr><td>Depo ve envanter</td><td>%100</td><td>%88</td><td class="durum iyi">Yolunda</td></tr>
+    </table>
+    <h2>Öne Çıkan Gelişmeler</h2>
+    <ul><li>Talep takip sistemi pilot uygulaması tamamlandı.</li><li>Enerji verimliliği için 6 binada ön etüt yapıldı.</li><li>Yıllık ihale takvimi %90 oranında uygulandı.</li></ul>
+    <h2>Riskler ve Önlemler</h2>
+    <ul><li><b>Bakım sözleşmeleri:</b> Dağınık yapı maliyeti artırıyor → birleştirme önerisi hazırlandı.</li><li><b>Araç yaşı:</b> Filonun %30'u 10 yaş üstü → yenileme planı sunulacak.</li></ul>
+  </div>
+  <div class="alt"><span class="gizli">HİZMETE ÖZEL</span><span>Sayfa 1 / 2</span></div>
+</div>
+
+<div class="sayfa">
+  <div class="icerik" style="padding-top:14mm">
+    <h2>Karar Gerektiren Konular</h2>
+    <table>
+      <tr><th>#</th><th>Konu</th><th>Önerilen Karar</th><th>Termin</th></tr>
+      <tr><td>1</td><td>Filo yenileme planı</td><td>Planın onaylanması</td><td>Ocak 2027</td></tr>
+      <tr><td>2</td><td>Bakım sözleşmeleri</td><td>Tek çatı altında ihale</td><td>Şubat 2027</td></tr>
+      <tr><td>3</td><td>Ek personel</td><td>5 kadro talebi</td><td>Mart 2027</td></tr>
+    </table>
+    <h2>Önümüzdeki Dönem Takvimi</h2>
+    <table>
+      <tr><th>Dönem</th><th>Faaliyet</th></tr>
+      <tr><td>1. Çeyrek</td><td>Filo envanterinin sayısallaştırılması</td></tr>
+      <tr><td>2. Çeyrek</td><td>Talep takip sisteminin devreye alınması</td></tr>
+      <tr><td>3. Çeyrek</td><td>Enerji verimliliği uygulamaları</td></tr>
+      <tr><td>4. Çeyrek</td><td>Performans değerlendirme ve raporlama</td></tr>
+    </table>
+    <h2>Notlar</h2>
+    <p>[Ek açıklamalar, dayanak mevzuat, ilgili birimler]</p>
+  </div>
+  <div class="alt"><span class="gizli">HİZMETE ÖZEL</span><span>Sayfa 2 / 2</span></div>
+</div>
+</body>
+</html>

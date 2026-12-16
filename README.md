@@ -34,15 +34,34 @@ Belediyelere özel hazır bir Türkçe sunum şablonu içeren bir GitHub deposu 
 2. **Veri destekli rapor:** Excel / CSV verisini python-pptx ile slayta, ECharts ile grafiğe dönüştürün.
 3. **Tanıtım veya bilgilendirme videosu:** HyperFrames ile HTML sahnesi yazıp MP4 alın.
 
-## 4. Önerilen klasör yapısı (henüz oluşturulmadı)
+## 4. Hazır şablonlar (kuruldu)
 
 ```
-sunumlar/      -> Marp .md dosyaları
-videolar/      -> HyperFrames projeleri
-veri/          -> CSV / XLSX kaynak veriler (kişisel veri koymayın)
-sablon/        -> Kurumsal tema, logo, renk ve yazı tipleri
-cikti/         -> PDF, PPTX, MP4 çıktıları
+sablon/tema.css                    -> Kurumsal renkler (tek yerden değişir)
+sunumlar/ornek-brifing/            -> Animasyonlu 8 slaytlık sunum (reveal.js)
+brifing/ornek-brifing-notu.html    -> 2 sayfalık A4 brifing notu
+araclar/                           -> Yerel sunucu ve PDF aracı
+cikti/                             -> PDF çıktıları
 ```
+
+**Kullanım**
+
+```bash
+npm install
+npm run sunum
+```
+
+Sunum şu adreste açılır: `http://localhost:8080/sunumlar/ornek-brifing/` (F: tam ekran, S: konuşmacı notları, Esc: slayt özeti).
+
+```bash
+npx playwright install chromium
+npm run pdf -- sunumlar/ornek-brifing
+npm run pdf -- brifing/ornek-brifing-notu.html
+```
+
+PDF'ler `cikti/` klasörüne yazılır. Şablonlardaki rakam ve metinler **örnek veridir**, kendi verilerinizle değiştirin. Yeni sunum için `sunumlar/ornek-brifing` klasörünü kopyalayın.
+
+Tüm dosyalar yerelden çalışır, internet bağlantısı gerekmez.
 
 ## 5. Gizlilik uyarısı
 
